@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSHM purge 定位自动修复",
+    "description": "把当前 DSHM 核心写入 DSH_BASE，使 dsh-purge 在更新后仍能定位宿主。"
+  }
+}
