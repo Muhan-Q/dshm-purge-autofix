@@ -1,0 +1,3 @@
+- insert:
+    - id: dshm-purge-autofix
+      name: 'dshm-purge-autofix'
