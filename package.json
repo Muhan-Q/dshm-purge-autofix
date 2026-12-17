@@ -1,0 +1,44 @@
+{
+  "name": "dshm-purge-autofix",
+  "version": "1.0.0",
+  "description": "DSHM 端侧伴生插件：把当前核心的 @deepseek-ai 写进 DSH_BASE，让 dsh-purge 更新后仍能定位宿主",
+  "license": "MIT",
+  "author": "Muhan-Q",
+  "homepage": "https://github.com/Muhan-Q/dshm-purge-autofix#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Muhan-Q/dshm-purge-autofix.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Muhan-Q/dshm-purge-autofix/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dshm",
+    "dsh-purge",
+    "harmonyos",
+    "plugin"
+  ],
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
