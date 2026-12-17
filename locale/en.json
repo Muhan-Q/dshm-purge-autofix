@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSHM purge host autofix",
+    "description": "Pins DSH_BASE to the running DSHM core so dsh-purge keeps locating its host after updates."
+  }
+}
