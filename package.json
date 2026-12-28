@@ -1,7 +1,7 @@
 {
   "name": "dshm-purge-autofix",
-  "version": "1.0.0",
-  "description": "DSHM 端侧伴生插件：把当前核心的 @deepseek-ai 写进 DSH_BASE，让 dsh-purge 更新后仍能定位宿主",
+  "version": "1.1.0",
+  "description": "DSHM 端侧伴生插件：固定 DSH_BASE，并自动修复 dsh-purge #78 的 overlay .bak 回退锚点",
   "license": "MIT",
   "author": "Muhan-Q",
   "homepage": "https://github.com/Muhan-Q/dshm-purge-autofix#readme",
