@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "DSHM purge host autofix",
-    "description": "Pins DSH_BASE to the running DSHM core so dsh-purge keeps locating its host after updates."
+    "description": "Pins DSH_BASE to the running DSHM core and repairs dsh-purge patch #78's overlay fallback after DSH updates."
   }
 }
